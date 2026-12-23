@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MediTimeline</title>
+<meta name="claude:search" content="A medical record organizer. Add PDF reports to build a chronological health timeline, read plain explanations of lab terms, compare two reports and track appointments. Data is encrypted in your browser.">
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body><canvas id="bg" aria-hidden="true"></canvas><main>
+<h1>MediTimeline</h1>
+<p>Your family’s medical reports in date order, ready for the next doctor visit.</p>
+<div id="app"></div>
+<p id="msg" role="status"></p>
+<small>This organizes information and doesn’t diagnose. Ranges shown are typical adult values; use the range printed on your report and ask your doctor.</small>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js"></script>
+<script src="app.js"></script></body></html>

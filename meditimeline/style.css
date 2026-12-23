@@ -1,0 +1,16 @@
+:root{color-scheme:light;--bg:#f2f6f8;--card:#fff;--ink:#142f43;--mute:#526977;--line:#c9d7df;--teal:#0b6e75;--on:#fff;--flag:#ffe59a;--flagink:#3d2e00;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0e1c27;--card:#162a38;--ink:#e6f0f5;--mute:#9db3c0;--line:#2d4657;--teal:#62c3c4;--on:#08222a;--flag:#6b5312;--flagink:#fff0bd}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0e1c27;--card:#162a38;--ink:#e6f0f5;--mute:#9db3c0;--line:#2d4657;--teal:#62c3c4;--on:#08222a;--flag:#6b5312;--flagink:#fff0bd}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 'Atkinson Hyperlegible',system-ui,sans-serif}
+main{max-width:760px;margin:auto;padding:24px 16px}h1,h2,h3{font-family:'Source Serif 4',Georgia,serif;line-height:1.2;margin:0 0 8px}h1{font-size:2rem}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+button,input,textarea,select{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:6px;padding:8px 12px;max-width:100%}
+button{cursor:pointer}button.go,nav button[aria-pressed=true]{background:var(--teal);color:var(--on);border-color:var(--teal)}
+textarea{width:100%;min-height:120px}label{display:block;margin:8px 0}:focus-visible{outline:3px solid var(--teal)}
+.box{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px;margin:12px 0}
+.tl{border-left:3px solid var(--teal);padding-left:20px;margin-left:6px}.ev{position:relative}
+.ev:before{content:"";position:absolute;left:-29px;top:20px;width:15px;height:15px;border-radius:50%;background:var(--bg);border:3px solid var(--teal)}
+.chip{display:inline-block;margin:4px 6px 0 0;padding:3px 8px;border:1px solid var(--line);border-radius:4px;font-size:.9rem}
+.flag{background:var(--flag);color:var(--flagink)}small{color:var(--mute)}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%}td,th{text-align:left;padding:8px;border-bottom:1px solid var(--line)}
+#bg{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
